@@ -1,0 +1,47 @@
+{
+  "project_info": {
+    "project_number": "437449085311",
+    "project_id": "mixillo-15d59",
+    "storage_bucket": "mixillo-15d59.firebasestorage.app"
+  },
+  "client": [
+    {
+      "client_info": {
+        "mobilesdk_app_id": "1:437449085311:android:912080fb7eac4ce6deca4a",
+        "android_client_info": {
+          "package_name": "com.mixillo"
+        }
+      },
+      "oauth_client": [
+        {
+          "client_id": "437449085311-p5v8ie33fu20n8dv6566ikgl4lhatoi8.apps.googleusercontent.com",
+          "client_type": 1,
+          "android_info": {
+            "package_name": "com.mixillo",
+            "certificate_hash": "8115b282590163c9b879786a6c2c51653a6b3bfa"
+          }
+        },
+        {
+          "client_id": "437449085311-l7d8o4vfmrr1rr95l0afc9n633s2ois0.apps.googleusercontent.com",
+          "client_type": 3
+        }
+      ],
+      "api_key": [
+        {
+          "current_key": "AIzaSyDkKAit54cTi4FDhaAvWs4HNirclh0EuNM"
+        }
+      ],
+      "services": {
+        "appinvite_service": {
+          "other_platform_oauth_client": [
+            {
+              "client_id": "437449085311-l7d8o4vfmrr1rr95l0afc9n633s2ois0.apps.googleusercontent.com",
+              "client_type": 3
+            }
+          ]
+        }
+      }
+    }
+  ],
+  "configuration_version": "1"
+}
